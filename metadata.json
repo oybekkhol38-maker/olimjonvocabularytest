@@ -1,0 +1,6 @@
+{
+  "name": "WordBridge UZ",
+  "description": "Interactive English-Uzbek beginner vocabulary training with flashcards, a structured search dictionary, custom progress indicators, and an adaptive spaced-rehearsal quiz system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
